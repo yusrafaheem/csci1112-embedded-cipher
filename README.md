@@ -1,6 +1,6 @@
 # Embedded Cipher Word Extractor (CSCI 1112 HW02)
 
-A Java program for GWU's CSCI 1112 course that decodes messages hidden inside a cipher character stream. Given a dictionary of valid words, it finds every dictionary word embedded in the cipher, extracts them in the order they're found (left to right), and repeats the scan on what's left, since removing a word can cause new words to become contiguous.
+A Java program that decodes messages hidden inside a cipher character stream. Given a dictionary of valid words, it finds every dictionary word embedded in the cipher, extracts them in the order they're found (left to right), and repeats the scan on what's left, since removing a word can cause new words to become contiguous.
 
 ## What I wrote
 
